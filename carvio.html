@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carvio Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #000;
+      --muted: #737373;
+      --placeholder: #cecece;
+      --bar: #e0e0e0;
+      --marker: #d9d9d9;
+      --rule: #bfbfbf;
+      --border: #d6d6d6;
+      --page: #f5f5f5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 40px 24px 80px;
+      background: var(--page);
+      color: var(--ink);
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: normal;
+    }
+
+    h1, h2, h3, p, ul, ol { margin: 0; }
+
+    .page-head { max-width: 1460px; margin: 0 auto 36px; }
+    .page-head h1 { font-size: 34px; font-weight: 700; }
+    .page-head p { margin-top: 10px; font-size: 19px; color: var(--muted); }
+
+    .boards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 180px;
+      justify-content: center;
+      max-width: 1460px;
+      margin: 0 auto;
+    }
+
+    .board-label { font-size: 20px; font-weight: 500; margin-bottom: 12px; }
+
+    .board {
+      width: 640px;
+      max-width: 100%;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding-bottom: 60px;
+    }
+
+    /* shared pieces */
+    .inset { padding: 0 44px; }
+    .placeholder { background: var(--placeholder); }
+    /* ---------- Carvio ---------- */
+    .rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+    .h-xl { font-size: 26px; font-weight: 800; }
+    .h-lg { font-size: 26px; font-weight: 700; }
+    .h-md { font-size: 24px; font-weight: 700; }
+    .h-sm { font-size: 16px; font-weight: 700; }
+    .stack > * + * { margin-top: 1em; }
+
+    .card {
+      width: 520px;
+      max-width: calc(100% - 106px);
+      margin-left: 53px;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 28px;
+    }
+    .card + .card { border-top: 0; }
+    .card-title { color: var(--muted); font-size: 24px; font-weight: 800; }
+    .card .bar { height: 2px; background: var(--bar); margin: 14px 0; }
+    .card .body { padding: 0 0 0 0; }
+
+    .carvio .figure .wordmark { color: var(--muted); font-size: 48px; font-weight: 700; }
+    .carvio .figure .media { height: 230px; background: var(--bar); }
+    .carvio .lede, .carvio .goals { padding-bottom: 20px; }
+    .carvio .goals .h-md + p { margin-top: 13px; }
+    .carvio .goals p + .h-md { margin-top: 18px; }
+
+    .challenge {
+      display: grid;
+      grid-template-columns: 204px 269px;
+      justify-content: space-between;
+      padding: 0 53px 0 54px;
+      margin-top: 49px;
+    }
+    .challenge .h-lg { text-align: center; width: 194px; margin-bottom: 25px; }
+    .challenge p { letter-spacing: -0.08px; }
+    .challenge .placeholder { height: 297px; }
+
+    .carvio .different { margin-top: 23px; padding: 0 54px; }
+    .carvio .divider-gap { margin-top: 49px; }
+    .carvio .concerns { margin-top: 30px; padding: 0 58px 0 43px; }
+    .carvio .concerns .h-lg { margin-bottom: 31px; }
+    .carvio .concerns .h-sm { margin-bottom: 14px; }
+    .carvio .concerns p + .h-sm { margin-top: 40px; }
+    .carvio .concerns .after { margin-top: 31px; }
+
+    .carvio .strips { margin-top: 0; }
+    .carvio .strips img { display: block; width: 100%; height: auto; }
+
+    .carvio .iteration { padding: 0 36px 0 35px; }
+    .carvio .iteration p { margin-top: 22px; }
+    .carvio .iteration .placeholder { height: 347px; margin-top: 16px; }
+    .carvio .iteration .wide { margin: 22px -36px 0 -35px; height: 378px; }
+
+    @media (max-width: 680px) {
+      body { padding: 24px 12px; }
+      .challenge { grid-template-columns: 1fr; row-gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="boards">
+    <!-- ================= CARVIO (Kakeibo) ================= -->
+    <section aria-labelledby="carvio-label">
+      <h2 class="board-label" id="carvio-label">Kakeibo</h2>
+      <article class="board carvio">
+        <div class="card figure">
+          <h3 class="wordmark">Carvio</h3>
+          <div class="bar"></div>
+          <div class="media" role="img" aria-label="Image placeholder"></div>
+        </div>
+
+        <div class="card lede">
+          <h3 class="card-title">About Carvio</h3>
+          <div class="bar"></div>
+          <div class="body inset-sm">
+            <p style="padding: 0 0 0 25px; max-width: 493px;">Carvio is an an app that helps fresh college grads save up and buy a car. Savings is already tough with student loans that need to be paid, commuting to work, and living expenses, so why not make things easier with an app?<br>
+            Learn to save faster and more efficiently by tracking where your money goes.</p>
+          </div>
+        </div>
+
+        <div class="card goals">
+          <h3 class="card-title">Overall Goals</h3>
+          <div class="bar"></div>
+          <div style="padding-left: 25px;">
+            <h4 class="h-md">1. Save for a Car on Time</h4>
+            <p>Set monthly paycheck amount into the calculator to generate an estimated budget based on your income.<br>
+            Being able to stick to a set amount consistently instead of digging into your savings to make ends meet.</p>
+            <h4 class="h-md">2. Use Money Smartly</h4>
+            <p>Go beyond saving for a car and make money decsions easier by tracking your progress as you go.</p>
+          </div>
+        </div>
+
+        <div class="challenge">
+          <div>
+            <h3 class="h-lg">The Challenge</h3>
+            <p>Kristin is a college graduate who works as a full time restaurant worker while waiting for a job opportunity. Recently she got hired to her new dream job as a veterinarian, but struggles to save because she constantly pays money for Uber than riding the city bus. Her goal is to make $20,000 in 2 years to buy a used Honda Civic.</p>
+          </div>
+          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+        </div>
+
+        <p class="different">What makes Carvio different from other apps?<br>
+        It helps college grads save up for their very first car. It is made to help you save even with the bills college grads accumulate with student loan payments, living expenses, and commuting expenses.</p>
+
+        <hr class="rule divider-gap">
+
+        <div class="concerns">
+          <h3 class="h-lg">Potential Concerns</h3>
+          <h4 class="h-sm">Staying on Track with Your Goal</h4>
+          <p>On the landing page you’re brought to a fun bar how much you have saved out of your savings goal. You can edit your goal whenever your income changes or if you feel like the goal is too intimidating to follow.</p>
+          <h4 class="h-sm">Managing Money Smartly and Efficiently</h4>
+          <p>The accounts page helps you manage your money by showing your spending habits each month. You can see what is happening with your account each time you spend and it will categorize it with a bar graph so you can be aware of what you spend on the most.</p>
+          <h4 class="h-sm">What to do Next</h4>
+          <p>Seeing your money goals and knowing what steps to take to get closer to them is important. What should you cut back on? Is there a more cost effective way to do something? Tracking each money milestone motivates you to continue saving instead of digging into the money you’ve set aside for you car.</p>
+          <p class="after">These concerns inspired several ideas for what a good financial planning website looks like. I made several wireframes to get an idea of what my website would appear to the user.</p>
+        </div>
+
+        <div class="strips" style="margin-top: 0;">
+          <img src="assets/carvio-wireframes-1.png" width="1538" height="322" alt="Carvio wireframes, round 1: Dashboard, Accounts, Goal and Move screens">
+          <img src="assets/carvio-wireframes-2.png" width="1498" height="316" alt="Carvio wireframes, round 2: Dashboard, Accounts, Goal and Move screens">
+          <img src="assets/carvio-wireframes-3.png" width="1300" height="258" alt="Carvio wireframes, round 3: Dashboard, Accounts, Goal and Move screens">
+        </div>
+
+        <div class="iteration">
+          <p>After building my wireframes, I realized the information was way too generic of a financial planning app that is made to specifically help and didn’t address the issue at hand.</p>
+          <div class="placeholder wide" role="img" aria-label="Image placeholder"></div>
+
+          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
+          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+
+          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
+          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+
+          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
+          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+
+          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
+          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
