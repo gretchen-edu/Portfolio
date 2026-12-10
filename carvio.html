@@ -3,203 +3,236 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carvio Case Study</title>
+  <title>Carvio case study — Gretchen Riccobuono</title>
+  <meta name="claude:search" content="A UX/UI case study page for Carvio, a car-savings web app for new graduates. It walks through the persona, research, wireframes, a drag slider comparing two dashboard versions, the color palette and tabbed final screens. Similar to a product design case study.">
+  <meta name="description" content="Carvio: a savings web app that helps new grads save for their first car. UX/UI case study by Gretchen Riccobuono.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #000;
-      --muted: #737373;
-      --placeholder: #cecece;
-      --bar: #e0e0e0;
-      --marker: #d9d9d9;
-      --rule: #bfbfbf;
-      --border: #d6d6d6;
-      --page: #f5f5f5;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      padding: 40px 24px 80px;
-      background: var(--page);
-      color: var(--ink);
-      font-family: "Inter", system-ui, sans-serif;
-      font-size: 16px;
-      line-height: normal;
-    }
-
-    h1, h2, h3, p, ul, ol { margin: 0; }
-
-    .page-head { max-width: 1460px; margin: 0 auto 36px; }
-    .page-head h1 { font-size: 34px; font-weight: 700; }
-    .page-head p { margin-top: 10px; font-size: 19px; color: var(--muted); }
-
-    .boards {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 180px;
-      justify-content: center;
-      max-width: 1460px;
-      margin: 0 auto;
-    }
-
-    .board-label { font-size: 20px; font-weight: 500; margin-bottom: 12px; }
-
-    .board {
-      width: 640px;
-      max-width: 100%;
-      background: #fff;
-      border: 1px solid var(--border);
-      padding-bottom: 60px;
-    }
-
-    /* shared pieces */
-    .inset { padding: 0 44px; }
-    .placeholder { background: var(--placeholder); }
-    /* ---------- Carvio ---------- */
-    .rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
-    .h-xl { font-size: 26px; font-weight: 800; }
-    .h-lg { font-size: 26px; font-weight: 700; }
-    .h-md { font-size: 24px; font-weight: 700; }
-    .h-sm { font-size: 16px; font-weight: 700; }
-    .stack > * + * { margin-top: 1em; }
-
-    .card {
-      width: 520px;
-      max-width: calc(100% - 106px);
-      margin-left: 53px;
-      background: #fff;
-      border: 1px solid var(--border);
-      padding: 28px;
-    }
-    .card + .card { border-top: 0; }
-    .card-title { color: var(--muted); font-size: 24px; font-weight: 800; }
-    .card .bar { height: 2px; background: var(--bar); margin: 14px 0; }
-    .card .body { padding: 0 0 0 0; }
-
-    .carvio .figure .wordmark { color: var(--muted); font-size: 48px; font-weight: 700; }
-    .carvio .figure .media { height: 230px; background: var(--bar); }
-    .carvio .lede, .carvio .goals { padding-bottom: 20px; }
-    .carvio .goals .h-md + p { margin-top: 13px; }
-    .carvio .goals p + .h-md { margin-top: 18px; }
-
-    .challenge {
-      display: grid;
-      grid-template-columns: 204px 269px;
-      justify-content: space-between;
-      padding: 0 53px 0 54px;
-      margin-top: 49px;
-    }
-    .challenge .h-lg { text-align: center; width: 194px; margin-bottom: 25px; }
-    .challenge p { letter-spacing: -0.08px; }
-    .challenge .placeholder { height: 297px; }
-
-    .carvio .different { margin-top: 23px; padding: 0 54px; }
-    .carvio .divider-gap { margin-top: 49px; }
-    .carvio .concerns { margin-top: 30px; padding: 0 58px 0 43px; }
-    .carvio .concerns .h-lg { margin-bottom: 31px; }
-    .carvio .concerns .h-sm { margin-bottom: 14px; }
-    .carvio .concerns p + .h-sm { margin-top: 40px; }
-    .carvio .concerns .after { margin-top: 31px; }
-
-    .carvio .strips { margin-top: 0; }
-    .carvio .strips img { display: block; width: 100%; height: auto; }
-
-    .carvio .iteration { padding: 0 36px 0 35px; }
-    .carvio .iteration p { margin-top: 22px; }
-    .carvio .iteration .placeholder { height: 347px; margin-top: 16px; }
-    .carvio .iteration .wide { margin: 22px -36px 0 -35px; height: 378px; }
-
-    @media (max-width: 680px) {
-      body { padding: 24px 12px; }
-      .challenge { grid-template-columns: 1fr; row-gap: 24px; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Montserrat:wght@700&family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-  <main class="boards">
-    <!-- ================= CARVIO (Kakeibo) ================= -->
-    <section aria-labelledby="carvio-label">
-      <h2 class="board-label" id="carvio-label">Kakeibo</h2>
-      <article class="board carvio">
-        <div class="card figure">
-          <h3 class="wordmark">Carvio</h3>
-          <div class="bar"></div>
-          <div class="media" role="img" aria-label="Image placeholder"></div>
-        </div>
+<body class="t-carvio">
+<a class="skip" href="#overview">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="40" height="40"><span>Gretchen Riccobuono</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#how">How I design</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a class="pill" href="index.html#contact">Let's talk</a></li>
+    </ul>
+  </div>
+</header>
 
-        <div class="card lede">
-          <h3 class="card-title">About Carvio</h3>
-          <div class="bar"></div>
-          <div class="body inset-sm">
-            <p style="padding: 0 0 0 25px; max-width: 493px;">Carvio is an an app that helps fresh college grads save up and buy a car. Savings is already tough with student loans that need to be paid, commuting to work, and living expenses, so why not make things easier with an app?<br>
-            Learn to save faster and more efficiently by tracking where your money goes.</p>
+<main>
+  <section class="cs-hero" style="--cbg:#DFEFF1">
+    <div class="wrap">
+      <a class="back" href="index.html#work">← All work</a>
+      <span class="kicker">Case study · Desktop web app</span>
+      <h1>Helping new grads save for their very first car.</h1>
+      <p class="lead">Most budgeting apps show you everything. Carvio shows you one answer first: are you on track? Then it tells you what to do next.</p>
+      <div class="meta-row">
+        <div><small>Role</small><b>UX/UI design &amp; research</b></div>
+        <div><small>Platform</small><b>Desktop web app</b></div>
+        <div><small>Tools</small><b>Figma</b></div>
+        <div><small>Type</small><b>Solo class project</b></div>
+      </div>
+      <div class="stage" data-player>
+        <div class="browser">
+          <div class="bar"><i></i><i></i><i></i><span>carvio.app</span></div>
+          <div class="view">
+            <img class="on" src="assets/case/carvio-dashboard.jpg" alt="Carvio dashboard: Yes! You're about $1,000 ahead of plan" data-cap="Dashboard: am I on track?">
+            <img src="assets/case/carvio-goals.jpg" alt="Carvio goals screen" data-cap="Goals: what should I do next?">
+            <img src="assets/case/carvio-accounts.jpg" alt="Carvio accounts screen" data-cap="Accounts: what changed this month">
+            <img src="assets/case/carvio-transfers.jpg" alt="Carvio transfers screen" data-cap="Move money: saving in one tap">
+            <img src="assets/case/carvio-calculator.jpg" alt="Carvio car calculator" data-cap="Car calculator: the real price">
+            <img src="assets/case/carvio-learn.jpg" alt="Carvio learn screen" data-cap="Learn: lessons that save real money">
           </div>
         </div>
+        <div class="dots" aria-hidden="true"></div>
+        <p class="caption"></p>
+      </div>
+    </div>
+  </section>
 
-        <div class="card goals">
-          <h3 class="card-title">Overall Goals</h3>
-          <div class="bar"></div>
-          <div style="padding-left: 25px;">
-            <h4 class="h-md">1. Save for a Car on Time</h4>
-            <p>Set monthly paycheck amount into the calculator to generate an estimated budget based on your income.<br>
-            Being able to stick to a set amount consistently instead of digging into your savings to make ends meet.</p>
-            <h4 class="h-md">2. Use Money Smartly</h4>
-            <p>Go beyond saving for a car and make money decsions easier by tracking your progress as you go.</p>
-          </div>
+  <nav class="toc" aria-label="Case study sections"><div class="wrap">
+    <a href="#overview">Overview</a><a href="#user">User</a><a href="#research">Research</a><a href="#process">Process</a><a href="#versions">Two versions</a><a href="#visual">Visual design</a><a href="#final">Final design</a><a href="#reflection">Reflection</a>
+  </div></nav>
+
+  <section class="cs-sec" id="overview">
+    <div class="narrow">
+      <span class="label">Overview</span>
+      <h2 class="claim reveal">A savings app should answer one question before it shows a single number.</h2>
+      <p class="reveal">That question is <b>“Am I on track for my car?”</b> New grads have their first real paycheck, their first real bills, and usually no plan for a big purchase. Banking apps give them balances and charts but leave them to work out the answer on their own.</p>
+      <div class="cols3">
+        <div class="box reveal"><span class="n">01</span><h3>The problem</h3><p>New grads want a car but can't tell if their saving is enough. The numbers are there; the answer isn't.</p></div>
+        <div class="box reveal"><span class="n">02</span><h3>The user</h3><p>Recent graduates with a first salary, a specific car in mind, and a deadline they care about.</p></div>
+        <div class="box reveal"><span class="n">03</span><h3>The solution</h3><p>A web app built around one goal. Every screen leads with status, then the next step.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec alt" id="user">
+    <div class="narrow">
+      <span class="label">Meet Kristin</span>
+      <h2 class="claim reveal">Kristin isn't bad with money. She just can't see the cost of small habits.</h2>
+      <p class="reveal">Kristin is a recent grad who wants a used Honda Civic. She has a goal and a deadline, and she's saving. What she can't see is how her everyday choices push that deadline back.</p>
+      <div class="stats">
+        <div class="stat reveal" style="--sc:#fff"><b>$20,000</b><span>for a used Civic, saved over 2 years (by July 2028)</span></div>
+        <div class="stat reveal" style="--sc:#FFF2EA"><b>$310/mo</b><span>on Uber rides, up 40%, when a $65 bus pass covers her commute</span></div>
+        <div class="stat reveal" style="--sc:#E3F6F0"><b>1 more loan</b><span>is what happens if she misses her date</span></div>
+      </div>
+      <p class="quote reveal">She doesn't need more data. She needs to know where she stands and what to change.</p>
+    </div>
+  </section>
+
+  <section class="cs-sec" id="research">
+    <div class="narrow">
+      <span class="label">Research</span>
+      <h2 class="claim reveal">Users weren't asking for more features. They were asking two questions.</h2>
+      <p class="reveal">In my research, three concerns came up again and again. They all boiled down to two questions, so I gave each one a home in the app.</p>
+      <div class="cols3">
+        <div class="box reveal"><span class="n">01</span><h3>Staying on track</h3><p>“Am I saving enough, or am I falling behind?”</p></div>
+        <div class="box reveal"><span class="n">02</span><h3>Managing money smartly</h3><p>“Where is my money actually going each month?”</p></div>
+        <div class="box reveal"><span class="n">03</span><h3>Knowing what's next</h3><p>“What's the one thing I should change?”</p></div>
+      </div>
+      <div class="cols2">
+        <div class="box reveal" style="border-color:var(--navy)"><span class="n">Q1</span><h3>“Am I on track?”</h3><p>Answered on the <b>Dashboard</b>, in the first line she reads.</p></div>
+        <div class="box reveal" style="border-color:var(--navy)"><span class="n">Q2</span><h3>“What should I do next?”</h3><p>Answered on <b>Goals</b>, with real swaps and how much time each one saves.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec alt" id="process">
+    <div class="narrow">
+      <span class="label">Process</span>
+      <h2 class="claim reveal">Generic wireframes made a generic app, so I redesigned around the car.</h2>
+      <p class="reveal">My first wireframes could have belonged to any budgeting app: accounts, charts, a credit score. Nothing on them said <b>“car.”</b> So I went back through every screen and asked one thing: does this help Kristin get her Civic on time? If not, it moved down the page or left.</p>
+      <div class="wires reveal">
+        <img src="assets/case/carvio-wire-1.png" alt="Early wireframe strip" loading="lazy" class="zoom">
+        <img src="assets/case/carvio-wire-2.png" alt="Early wireframe strip" loading="lazy" class="zoom">
+        <img src="assets/case/carvio-wire-3.png" alt="Early wireframe strip" loading="lazy" class="zoom">
+      </div>
+      <p class="cap">Early wireframes. Tap any image to enlarge.</p>
+    </div>
+  </section>
+
+  <section class="cs-sec" id="versions">
+    <div class="wrap">
+      <div class="narrow" style="width:100%;max-width:820px;margin:0">
+        <span class="label">Two versions, side by side</span>
+        <h2 class="claim reveal">I kept the dashboard that answers the question, not the one with more numbers.</h2>
+        <p class="reveal">Both dashboards use the same data. Drag the handle to compare them.</p>
+      </div>
+      <div class="compare reveal">
+        <img src="assets/case/carvio-before.jpg" alt="Version 1 dashboard: many numbers, a FICO score and a 'getting off track' chart" loading="lazy">
+        <div class="after"><img src="assets/case/carvio-dashboard.jpg" alt="Version 2 dashboard: on-track status first, projected finish and what's helping" loading="lazy"></div>
+        <div class="handle"></div>
+        <span class="lab l">Version 1</span><span class="lab r">Version 2 · kept</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare version 1 and version 2 of the dashboard">
+      </div>
+      <p class="hint">← drag to compare →</p>
+      <div class="versions">
+        <div class="version reveal"><h3>Version 1 <i>Cut</i></h3>
+          <ul><li>Eight numbers compete for attention at the same size.</li><li>A FICO score card that has nothing to do with saving.</li><li>“You are getting off track” is hidden in a small chart label.</li><li>She has to do the math herself to know where she stands.</li></ul></div>
+        <div class="version kept reveal"><h3>Version 2 <i>Kept</i></h3>
+          <ul><li><b>Status comes first:</b> “Yes! You're about $1,000 ahead of plan.”</li><li>A plan marker shows where she should be today.</li><li>Projected finish (Mar 2028) sits next to her July 2028 deadline.</li><li>“What's helping” ties habits like rideshare to the goal.</li><li>The FICO card is gone.</li></ul></div>
+      </div>
+      <div class="why reveal"><h3>Why I kept version 2</h3><p>Version 1 was accurate, but it made Kristin do the work. Version 2 answers “Am I on track?” in the first sentence and gives her a reason to keep going. The FICO score moved to Learn, where it's explained in a lesson, instead of competing with her goal on the first screen.</p></div>
+    </div>
+  </section>
+
+  <section class="cs-sec alt" id="visual">
+    <div class="narrow">
+      <span class="label">Visual design</span>
+      <h2 class="claim reveal">Money is stressful, so the colors had to be calm and the warnings had to be warm.</h2>
+      <p class="reveal">Teal and navy build trust. Mint means “you're doing well.” Orange and peach flag things to look at without the panic of red. Click a swatch to copy its hex.</p>
+      <div class="swatches">
+        <button class="sw reveal" data-hex="#0A7893" style="--c:#0A7893"><i></i><span>Teal<small>#0A7893</small></span></button>
+        <button class="sw reveal" data-hex="#104661" style="--c:#104661"><i></i><span>Navy<small>#104661</small></span></button>
+        <button class="sw reveal" data-hex="#8DDCC6" style="--c:#8DDCC6"><i></i><span>Mint<small>#8DDCC6</small></span></button>
+        <button class="sw reveal" data-hex="#BBD7E8" style="--c:#BBD7E8"><i></i><span>Sky<small>#BBD7E8</small></span></button>
+        <button class="sw reveal" data-hex="#F4A467" style="--c:#F4A467"><i></i><span>Orange<small>#F4A467</small></span></button>
+        <button class="sw reveal" data-hex="#FFF2EA" style="--c:#FFF2EA"><i></i><span>Peach<small>#FFF2EA</small></span></button>
+      </div>
+      <div class="type-row">
+        <div class="reveal"><b style="font-family:Montserrat,sans-serif;font-weight:700">Aa</b><span>Montserrat Bold: headings and big numbers</span></div>
+        <div class="reveal d1"><b style="font-family:Inter,sans-serif;font-weight:500">Aa</b><span>Inter: body text, labels and tables</span></div>
+      </div>
+      <p class="reveal" style="margin-top:28px">I built the stat cards, status pills and “what's helping” rows as Figma components. That made every later screen faster to build and kept them consistent.</p>
+    </div>
+  </section>
+
+  <section class="cs-sec" id="final">
+    <div class="wrap">
+      <span class="label">Final design</span>
+      <h2 class="claim reveal">Every screen ends with a next step, never a dead end.</h2>
+      <div class="viewer">
+        <div class="tabs" role="tablist" aria-label="Carvio screens">
+          <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Dashboard</button>
+          <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Goals</button>
+          <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Accounts</button>
+          <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Move money</button>
+          <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Car savings</button>
+          <button role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1">Learn</button>
         </div>
-
-        <div class="challenge">
-          <div>
-            <h3 class="h-lg">The Challenge</h3>
-            <p>Kristin is a college graduate who works as a full time restaurant worker while waiting for a job opportunity. Recently she got hired to her new dream job as a veterinarian, but struggles to save because she constantly pays money for Uber than riding the city bus. Her goal is to make $20,000 in 2 years to buy a used Honda Civic.</p>
-          </div>
-          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+          <img class="zoom" src="assets/case/carvio-dashboard.jpg" alt="Dashboard screen" loading="lazy">
+          <div><span class="num">01</span><h3>Dashboard</h3><p>Answers “Am I on track?” before anything else.</p>
+            <ul class="ticks"><li>On-track status in plain words</li><li>Plan marker on the progress road</li><li>Monthly savings vs. plan chart</li><li>“What's helping” links habits to the goal</li></ul></div>
         </div>
-
-        <p class="different">What makes Carvio different from other apps?<br>
-        It helps college grads save up for their very first car. It is made to help you save even with the bills college grads accumulate with student loan payments, living expenses, and commuting expenses.</p>
-
-        <hr class="rule divider-gap">
-
-        <div class="concerns">
-          <h3 class="h-lg">Potential Concerns</h3>
-          <h4 class="h-sm">Staying on Track with Your Goal</h4>
-          <p>On the landing page you’re brought to a fun bar how much you have saved out of your savings goal. You can edit your goal whenever your income changes or if you feel like the goal is too intimidating to follow.</p>
-          <h4 class="h-sm">Managing Money Smartly and Efficiently</h4>
-          <p>The accounts page helps you manage your money by showing your spending habits each month. You can see what is happening with your account each time you spend and it will categorize it with a bar graph so you can be aware of what you spend on the most.</p>
-          <h4 class="h-sm">What to do Next</h4>
-          <p>Seeing your money goals and knowing what steps to take to get closer to them is important. What should you cut back on? Is there a more cost effective way to do something? Tracking each money milestone motivates you to continue saving instead of digging into the money you’ve set aside for you car.</p>
-          <p class="after">These concerns inspired several ideas for what a good financial planning website looks like. I made several wireframes to get an idea of what my website would appear to the user.</p>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+          <img class="zoom" src="assets/case/carvio-goals.jpg" alt="Goals screen" loading="lazy">
+          <div><span class="num">02</span><h3>Goals</h3><p>Answers “What should I do next?” with real trade-offs.</p>
+            <ul class="ticks"><li>Swap 3 Uber rides a week for the bus: <b>+$220/mo</b></li><li>That change moves her car to <b>Dec 2027</b></li><li>Each suggestion shows exactly how much time it saves</li></ul></div>
         </div>
-
-        <div class="strips" style="margin-top: 0;">
-          <img src="assets/carvio-wireframes-1.png" width="1538" height="322" alt="Carvio wireframes, round 1: Dashboard, Accounts, Goal and Move screens">
-          <img src="assets/carvio-wireframes-2.png" width="1498" height="316" alt="Carvio wireframes, round 2: Dashboard, Accounts, Goal and Move screens">
-          <img src="assets/carvio-wireframes-3.png" width="1300" height="258" alt="Carvio wireframes, round 3: Dashboard, Accounts, Goal and Move screens">
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+          <img class="zoom" src="assets/case/carvio-accounts.jpg" alt="Accounts screen" loading="lazy">
+          <div><span class="num">03</span><h3>Accounts</h3><p>Shows where the month went and points out what changed, so a habit gets noticed before it turns into a problem.</p>
+            <ul class="ticks"><li>Came in, went out, saved for the car, left over</li><li>“Where it went” compares each category to last month</li><li>“What changed?” flags rideshare: <b>+$90</b>, 14 rides vs. 10</li></ul></div>
         </div>
-
-        <div class="iteration">
-          <p>After building my wireframes, I realized the information was way too generic of a financial planning app that is made to specifically help and didn’t address the issue at hand.</p>
-          <div class="placeholder wide" role="img" aria-label="Image placeholder"></div>
-
-          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
-          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
-
-          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
-          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
-
-          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
-          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
-
-          <p>The library starter gave me a good foundation of what I needed in my web app, however I didn’t really use it after a while, so I resorted to my own library instead. Then I went back to library again to organize my buttons.</p>
-          <div class="placeholder" role="img" aria-label="Image placeholder"></div>
+        <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+          <img class="zoom" src="assets/case/carvio-transfers.jpg" alt="Transfers screen" loading="lazy">
+          <div><span class="num">04</span><h3>Move money</h3><p>Saving should take one tap, not a trip to the bank app.</p>
+            <ul class="ticks"><li>Transfer and auto-save from the same screen</li><li>Auto-save adds <b>+$217/mo</b></li><li>That's about <b>3 months sooner</b></li></ul>
+            <div class="thumbs" style="grid-template-columns:1fr 1fr;margin-top:20px"><img class="zoom" src="assets/case/carvio-transfer-popup.jpg" alt="Transfer pop-up" loading="lazy"><img class="zoom" src="assets/case/carvio-autosave-popup.jpg" alt="Auto-save pop-up" loading="lazy"></div></div>
         </div>
-      </article>
-    </section>
-  </main>
+        <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+          <img class="zoom" src="assets/case/carvio-calculator.jpg" alt="Car calculator screen" loading="lazy">
+          <div><span class="num">05</span><h3>Car savings &amp; calculator</h3><p>The sticker price isn't the real price. The calculator shows the full cost.</p>
+            <ul class="ticks"><li>Drive-away total: <b>$21,910</b></li><li>Paying cash saves <b>$1,914</b> in interest</li></ul>
+            <div class="thumbs" style="grid-template-columns:1fr;margin-top:20px"><img class="zoom" src="assets/case/carvio-car-savings.jpg" alt="Car savings screen" loading="lazy"></div></div>
+        </div>
+        <div class="panel" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+          <img class="zoom" src="assets/case/carvio-learn.jpg" alt="Learn screen" loading="lazy">
+          <div><span class="num">06</span><h3>Learn</h3><p>First-time buyers often overpay by $1,000 or more. Five-minute lessons turn that into money she keeps.</p>
+            <ul class="ticks"><li>Every lesson shows what it could save her</li><li>Lessons are written for her Civic, not cars in general</li><li>Progress ring: 2 of 6 done, <b>$1,250</b> saved so far</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec alt" id="reflection">
+    <div class="narrow">
+      <span class="label">Reflection</span>
+      <h2 class="claim reveal">The best thing I added to Carvio was a sentence. The best thing I removed was a score.</h2>
+      <div class="learned">
+        <div class="box reveal"><span class="n">01</span><h3>Specific beats generic</h3><p>Designing for Kristin and her Civic made every choice easier than designing for “users.”</p></div>
+        <div class="box reveal"><span class="n">02</span><h3>Lead with the answer</h3><p>People open a money app to feel sure. Status goes first; details go underneath.</p></div>
+        <div class="box reveal"><span class="n">03</span><h3>Systems save time</h3><p>Building components early let me redesign whole screens in an afternoon.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <a class="next" href="cookly.html" style="--nbg:#F9D9CC;--nin:#221B16"><div class="wrap"><small>Next case study</small>
+    <div class="t">Cookly <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div></a>
+</main>
+<footer class="wrap mini-foot"><span>© 2026 Gretchen Riccobuono</span><a href="mailto:gretchenlyn.876937@gmail.com">gretchenlyn.876937@gmail.com</a></footer>
+<script src="assets/main.js"></script>
 </body>
 </html>
