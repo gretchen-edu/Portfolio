@@ -21,6 +21,33 @@
     $$("a", menu).forEach(a => a.addEventListener("click", () => set(false)));
   }
 
+  /* in-page links (top menu, buttons, section menu): scroll there ourselves,
+     so they land just below the sticky bars and work in every browser */
+  const barsHeight = () => [".nav", ".toc"].reduce((h, s) => { const el = $(s); return h + (el ? el.offsetHeight : 0); }, 0);
+  const goTo = (id, smooth) => {
+    const el = id && document.getElementById(id);
+    if (!el) return false;
+    const y = id === "main" ? 0 : el.getBoundingClientRect().top + scrollY - barsHeight() + 2;
+    scrollTo({ top: Math.max(0, y), behavior: smooth && !reduce ? "smooth" : "auto" });
+    return true;
+  };
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    let url; try { url = new URL(a.getAttribute("href"), location.href); } catch (err) { return; }
+    if (!url.hash || url.pathname !== location.pathname) return;
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (goTo(id, true)) {
+      e.preventDefault();
+      try { history.replaceState(null, "", "#" + id); } catch (err) {}
+    }
+  });
+  /* arriving from another page with #section: land there once the page has laid out */
+  if (location.hash && !$("#project")) {
+    const id = decodeURIComponent(location.hash.slice(1));
+    addEventListener("load", () => setTimeout(() => goTo(id, false), 60));
+  }
+
   /* reveal: one gentle fade for the whole site */
   const revealIO = hasIO ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }) : null;
   const watch = el => revealIO ? revealIO.observe(el) : el.classList.add("in");

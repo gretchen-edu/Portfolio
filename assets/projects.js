@@ -148,38 +148,5 @@ window.PROJECTS = [
       { src: "crime-punishment.jpg", alt: "Crime and Punishment book cover, spine and back" },
       { src: "book-sketches.jpg", alt: "Eight pencil thumbnail sketches for the book cover", caption: "Process: pencil thumbnails exploring different approaches before choosing one to finalize." }
     ]
-  },
-  {
-    slug: "bodoni",
-    title: "Bodoni Type Poster",
-    short: "A dog built entirely from the characters of one typeface.",
-    tags: ["Typography"],
-    tools: "InDesign",
-    size: "Poster",
-    year: "2025",
-    course: "Typography 210",
-    color: "#E9E4DA", ink: "#1B1B2F",
-    cover: "bodoni.jpg",
-    body: [
-      "I chose Bodoni for a poster that shows off the typeface’s intricate lines. Using its contrasting thick and thin strokes, I built a dog out of Bodoni characters, sitting on the word “Bodoni.”"
-    ],
-    images: [{ src: "bodoni.jpg", alt: "Bodoni poster with a dog made of letterforms, shown leaning against a wall" }]
-  },
-  {
-    slug: "radio-waves",
-    title: "Radio Waves Headline",
-    short: "Custom headline type that moves like the story it tells.",
-    tags: ["Typography"],
-    tools: "InDesign, Photoshop",
-    size: "Newspaper spread",
-    year: "2025",
-    course: "Typography",
-    color: "#FF9EC2", ink: "#1B1B2F",
-    cover: "radio-waves.jpg",
-    body: [
-      "I picked an article, “Radio Waves Could Restore the Sense of Smell Without Surgery,” and designed custom headline typography that shows what the story is about before you read a word.",
-      "The letters of “Radio Waves” ripple across the page like a signal."
-    ],
-    images: [{ src: "radio-waves.jpg", alt: "Newspaper with a wavy “Radio Waves” headline held in a hand" }]
   }
 ];
