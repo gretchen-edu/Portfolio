@@ -15,10 +15,10 @@
 </head>
 <body class="t-cookly">
 <a class="skip" href="#overview">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
 <header class="nav">
+  <div class="progress" aria-hidden="true"></div>
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="40" height="40"><span>Gretchen Riccobuono</span></a>
+    <a class="brand" href="index.html"><svg class="mark" viewBox="240 205 490 475" fill="none" aria-hidden="true"><path d="M428 581 L417 246 C480 226 562 238 614 309 L444 438" stroke="#3FA9F5" stroke-width="34"/><path d="M460 425 L694 648" stroke="#3FA9F5" stroke-width="36"/><path d="M368 265 A197 197 0 1 0 661 436" stroke="#254A8A" stroke-width="34"/><path d="M570 413 L678 413 L678 449 L520 449 Z" fill="#254A8A"/></svg><span>Gretchen Riccobuono</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul id="menu">
       <li><a href="index.html#work">Work</a></li>
@@ -58,6 +58,16 @@
 
   <section class="cs-sec" id="overview">
     <div class="narrow">
+      <div class="tldr reveal">
+        <p class="tldr-h">The story in 30 seconds</p>
+        <ol>
+        <li><b>The problem</b><span>Parents who are new to cooking get lost in huge recipe libraries and fall back on takeout.</span></li>
+        <li><b>Who it's for</b><span>Nick, a busy dad who is willing to cook but doesn't feel confident in the kitchen.</span></li>
+        <li><b>What I designed</b><span>An iOS app that sorts recipes by a parent's worry (time, budget, picky eaters, too many ingredients), then walks them through cooking.</span></li>
+        <li><b>My key decision</b><span>I replaced a home screen sorted by meal (breakfast, lunch, dinner) with one sorted by those worries.</span></li>
+        <li><b>What I learned</b><span>Design for what people actually do, like splitting one dinner into toddler portions.</span></li>
+        </ol>
+      </div>
       <span class="label">Overview</span>
       <h2 class="claim reveal">Parents don't need more recipes. They need fewer, better ones.</h2>
       <p class="reveal">Cooking apps compete on how many recipes they have. For a parent with twenty minutes, a picky kid and little kitchen experience, a huge library is the problem. Cookly filters for <b>what this family can make tonight</b>, then walks them through it.</p>
@@ -115,7 +125,28 @@
       <span class="label">Process</span>
       <h2 class="claim reveal">I planned the structure before drawing a single screen.</h2>
       <p class="reveal">I studied how HelloFresh and Yummly organize their content, then mapped Cookly into three areas: Recipes, Favorites and Nutrition. Under each one I listed what a parent can do there. After that, I sketched 32 screen ideas by hand.</p>
-      <figure class="full reveal"><img class="zoom" src="assets/case/cookly-sitemap.jpg" alt="Cookly sitemap: Recipes, Favorites and Nutrition branches" loading="lazy"><figcaption class="cap">Sitemap: three sections, each with what a parent can do there.</figcaption></figure>
+      <figure class="full reveal sitemap" aria-label="Cookly sitemap">
+        <div class="sm-root">Cookly app</div>
+        <div class="sm-cols">
+          <div class="sm-col" style="--sc:#F2542D">
+            <div class="sm-sec">Recipes</div>
+            <ol class="sm-pages"><li>Prep guide</li><li>Recipe cards</li><li>Cooking mode</li></ol>
+            <div class="sm-do"><b>What a parent can do here</b><ul><li>Tap a recipe → see the full recipe</li><li>Filter by active cooking time</li><li>Scale serving sizes</li></ul></div>
+          </div>
+          <div class="sm-col" style="--sc:#FFC23D">
+            <div class="sm-sec">Favorites</div>
+            <ol class="sm-pages"><li>Most frequent</li><li>Notes section</li><li>Backup recipes</li></ol>
+            <div class="sm-do"><b>What a parent can do here</b><ul><li>Tap a favorite → see the full recipe</li><li>Tag meals by family mood</li><li>Drag a meal → weekly planner</li></ul></div>
+          </div>
+          <div class="sm-col" style="--sc:#8DB580">
+            <div class="sm-sec">Nutrition</div>
+            <ol class="sm-pages"><li>Pediatric breakdown</li><li>Sneaky veggies</li><li>Weekly nutrition balance</li></ol>
+            <div class="sm-do"><b>What a parent can do here</b><ul><li>Toggle allergen filters</li><li>Log a recipe → family win tracker</li><li>Tap an item → ingredient substitute pop-up</li></ul></div>
+          </div>
+        </div>
+        <figcaption class="cap">Sitemap: three sections, each with what a parent can do there.</figcaption>
+      </figure>
+
       <figure class="full reveal"><img class="zoom" src="assets/case/cookly-sketches.jpg" alt="Sheet of six hand-drawn Cookly screen sketches" loading="lazy"><figcaption class="cap">One of six sketch sheets. Tap to enlarge.</figcaption></figure>
     </div>
   </section>

@@ -11,7 +11,7 @@ window.PROJECTS = [
     year: "2026",
     course: "GRC 355",
     color: "#FFC93C", ink: "#1B1B2F",
-    cover: "popems.jpg",
+    cover: "covers/popems.jpg",
     body: [
       "Inspired by bold American candy wrappers, I designed packaging for Pop’ems, a German candy brand. Pop’ems are balloon-animal gummies that pop in your mouth when you bite into them.",
       "I used bright primaries and Ben-Day dots to give the box a pop-art feel, and built 3D models of the gummies in Illustrator for the front of the package. The final piece was printed and assembled as a real box."
@@ -28,7 +28,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 220",
     color: "#1F2F7A", ink: "#FFFFFF",
-    cover: "atlantis.jpg",
+    cover: "covers/atlantis.jpg",
     body: [
       "For Reno’s Atlantis Casino, I designed an invitation to the casino’s 2026 New Year’s party. When you open the card, a slot machine pops up with gold coins scattered around it.",
       "The envelope and card use deep blues with gold foil-style accents, so the invite feels like a jackpot before you even read it."
@@ -45,7 +45,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 220",
     color: "#FF5A3C", ink: "#FFFFFF",
-    cover: "scorch.jpg",
+    cover: "covers/scorch.jpg",
     body: [
       "I designed a logo for an energy drink called Scorch. The mark is a flaming dragon that curls into a fireball to show energy, ferocity and boldness.",
       "The logo works in full color, black, gray and reversed, and I applied it to two cans, one for each flavor."
@@ -65,7 +65,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 220",
     color: "#8A2BE2", ink: "#FFFFFF",
-    cover: "vibeats-brand.jpg",
+    cover: "covers/vibeats-brand.jpg",
     body: [
       "Vibeats is a neon-themed restaurant I invented, where the food matches the vibe of the music you’re listening to. I named the brand and designed its logo as part of a large branding project.",
       "The restaurant is bright, vibrant and energetic, so the stationery glows: neon business cards, a sound-wave envelope, and a confetti folder."
@@ -82,7 +82,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 220",
     color: "#5B1650", ink: "#FFFFFF",
-    cover: "vibeats-app.jpg",
+    cover: "covers/vibeats-app.jpg",
     body: [
       "To make the Vibeats brand more believable, I designed its mobile ordering app. I started by laying out the basic components, then worked on how each screen functions, and finished with the visual design of every page.",
       "Users pick the music they vibe with, browse dishes from that genre, and check out, all in the brand’s neon purple and pink."
@@ -99,7 +99,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 210",
     color: "#254A8A", ink: "#FFFFFF",
-    cover: "stationery.jpg",
+    cover: "covers/ligature.jpg",
     body: [
       "For one of my branding projects, I designed a ligature logo from my initials, G and R, and applied it to a stationery set.",
       "I used two shades of blue with circle patterns along the edges of the envelope and letterhead to match the bold, round logo. It’s the same mark you see at the top of this site."
@@ -119,7 +119,7 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 220",
     color: "#7CC6F2", ink: "#1B1B2F",
-    cover: "pinwheel.jpg",
+    cover: "covers/pinwheel.jpg",
     body: [
       "The assignment was a brochure that uses sequences, diagrams and numbers to call out important information. I made a pinwheel infographic for kids that walks through the simple steps of making one.",
       "Long passages are broken up with visuals, and the back uses charts, graphs and illustrations so young readers can follow along."
@@ -139,14 +139,13 @@ window.PROJECTS = [
     year: "2025",
     course: "GRC 116",
     color: "#A3172B", ink: "#FFFFFF",
-    cover: "crime-punishment.jpg",
+    cover: "covers/crime-and-punishment.jpg",
     body: [
       "In one of my first design classes, I redesigned the cover of Crime and Punishment. I used a textured brush to make rough hatches across the cover that show distress.",
       "The two halves of the title are in different colors to separate the crime from the punishment, and “Punishment” overlaps the axe for symbolism."
     ],
     images: [
-      { src: "crime-punishment.jpg", alt: "Crime and Punishment book cover, spine and back" },
-      { src: "book-sketches.jpg", alt: "Eight pencil thumbnail sketches for the book cover", caption: "Process: pencil thumbnails exploring different approaches before choosing one to finalize." }
+      { src: "crime-punishment.jpg", alt: "Crime and Punishment book cover, spine and back" }
     ]
   }
 ];
