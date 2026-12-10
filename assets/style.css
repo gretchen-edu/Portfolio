@@ -545,3 +545,7 @@ section { scroll-margin-top: 80px; }
   a, button, [role="button"], label, summary, .zoom, .swatch, .card, .chapters li, .track, [data-go] { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='15' fill='%233FA9F5' fill-opacity='.35' stroke='%23254A8A' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='5' fill='%23254A8A'/%3E%3C/svg%3E") 18 18, pointer !important; }
   input, textarea { cursor: text; }
 }
+
+/* phones: the changing word gets its own line, so every word sits in the same spot */
+.m-br { display: none; }
+@media (max-width: 720px) { .m-br { display: inline; } }

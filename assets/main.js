@@ -95,8 +95,18 @@
   const swapEl = $(".swap"), words = $$(".swap .w"), chipImgs = $$(".chip.work img");
   let k = 0;
   const fit = () => { if (swapEl && words[k]) swapEl.style.width = words[k].offsetWidth + "px"; };
-  fit(); addEventListener("resize", fit);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  /* lock the headline to its tallest version so nothing around it moves when the word changes */
+  const big = swapEl && swapEl.closest("h1");
+  const lock = () => {
+    if (!big) return;
+    big.style.minHeight = "";
+    let max = 0;
+    words.forEach(w => { swapEl.style.width = w.offsetWidth + "px"; max = Math.max(max, big.offsetHeight); });
+    big.style.minHeight = max + "px";
+    fit();
+  };
+  lock(); addEventListener("resize", lock);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(lock);
   if (words.length && !reduce) {
     setInterval(() => {
       if (document.hidden) return;
