@@ -119,7 +119,7 @@
 
   /* Cookly tour: a phone that plays through the app like a video */
   $$("[data-video]").forEach(v => {
-    const screen = $(".screen", v), frames = $$("img", screen), tap = $(".tap", screen);
+    const screen = $(".screen", v), frames = $$(":scope > img, :scope > .sl", screen), tap = $(".tap", screen);
     const btn = $(".vbtn", v), track = $(".track", v), time = $(".time", v), cap = $(".vcap", v);
     const sec = v.closest("section"), chBtns = sec ? $$(".chapters button", sec) : [];
     const durs = frames.map(f => +f.dataset.d || 3000);
@@ -144,9 +144,20 @@
       } else set();
       cur = i; cap.textContent = frames[i].dataset.cap || "";
     };
+    /* screens that scroll: wait, scroll down, pause, scroll back up before the tap */
+    const ease = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+    const wins = frames.map(f => $$(".win img", f));
+    const setScroll = (i, e) => wins[i].forEach(im => { const d = -e * im.dataset.r; im.style.transform = im.dataset.dir === "h" ? `translateX(${d}%)` : `translateY(${d}%)`; });
+    const scrollAt = (i, u) => {
+      const f = frames[i], sd = +f.dataset.sd || 0; if (!sd) return 0;
+      const D = durs[i], a = 700, back = f.dataset.tap ? Math.min(900, sd) : 0, bs = D - 700 - back;
+      if (u < a) return 0; if (u < a + sd) return ease((u - a) / sd);
+      if (!back || u < bs) return 1; if (u < bs + back) return 1 - ease((u - bs) / back); return 0;
+    };
     const render = () => {
       let i = starts.findIndex((s, n) => t >= s && t < s + durs[n]); if (i < 0) i = frames.length - 1;
       show(i);
+      frames.forEach((_, n) => { if (wins[n].length && n >= i) setScroll(n, n === i ? scrollAt(i, t - starts[i]) : 0); });
       const f = frames[i];
       if (playing && f.dataset.tap && tapped !== i && t >= starts[i] + durs[i] - 700) {
         tapped = i; const [x, y] = f.dataset.tap.split(",");
