@@ -549,3 +549,7 @@ section { scroll-margin-top: 80px; }
 /* phones: the changing word gets its own line, so every word sits in the same spot */
 .m-br { display: none; }
 @media (max-width: 720px) { .m-br { display: inline; } }
+
+/* case study headlines in each app's deep color */
+.t-cookly .cs-hero h1 { color: #B83A17; }
+.t-carvio .cs-hero h1 { color: #065A6E; }
