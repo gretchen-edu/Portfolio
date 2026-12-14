@@ -191,7 +191,7 @@
   const grid = $("#grid");
   if (grid) {
     grid.innerHTML = P.map(p => `
-      <a class="card reveal" href="project.html#${esc(p.slug)}" data-tags="${esc(p.tags.join("|"))}" style="--c:${esc(p.color)}">
+      <a class="card reveal${p.href ? " wide" : ""}" href="${esc(p.href || "project.html#" + p.slug)}" data-tags="${esc(p.tags.join("|"))}" style="--c:${esc(p.color)}">
         <div class="frame"><img src="assets/work/${esc(p.cover)}" alt="${esc(p.title)}" loading="lazy"></div>
         <div class="row"><h3>${esc(p.title)}</h3><span class="yr">${esc(p.year || "")}</span></div>
         <p>${esc(p.short)}</p>
@@ -235,7 +235,7 @@
           <div class="shots">${rest.map(im => `<figure class="reveal"><div class="img"><img class="zoom" src="assets/work/${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy"></div>${im.caption ? `<figcaption>${esc(im.caption)}</figcaption>` : ""}</figure>`).join("")}</div>
         </div>
       </div></section>
-      <a class="next" href="project.html#${esc(nx.slug)}"><div class="wrap"><small>Next project</small>
+      <a class="next" href="${esc(nx.href || "project.html#" + nx.slug)}"><div class="wrap"><small>Next project</small>
         <div class="t">${esc(nx.title)} <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div></a>`;
     $$(".reveal", pr).forEach(watch);
   };

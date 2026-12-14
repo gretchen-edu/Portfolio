@@ -147,5 +147,20 @@ window.PROJECTS = [
     images: [
       { src: "crime-punishment.jpg", alt: "Crime and Punishment book cover, spine and back" }
     ]
+  },
+  {
+    slug: "lamiak",
+    href: "lamiak.html",
+    title: "Lamiak Typeface",
+    short: "A Basque display typeface with curls that move like water, designed with Claire and Madison.",
+    tags: ["Typography"],
+    tools: "Illustrator, Fontself",
+    size: "Typeface, 56 glyphs",
+    year: "2026",
+    course: "",
+    color: "#0D2A2F", ink: "#F2E6CF",
+    cover: "covers/lamiak.jpg",
+    body: ["Lamiak turns the curling hooks of traditional Basque lettering into the siren of Basque myth."],
+    images: []
   }
 ];

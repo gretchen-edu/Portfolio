@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamiak — A Basque Display Typeface</title>
+  <meta name="description" content="Lamiak is a Basque display typeface by Claire, Madison and Gretchen. Sharp, angular Basque serifs and heavy stems meet whimsical curls inspired by the Lamiak, the Basque sirens who lurk in deep waters and caves.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Lamiak.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/lamiak/lamiak.css?v=3">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+
+<!-- the ripple used for every reflection on the page -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <filter id="ripple" x="-5%" y="-20%" width="110%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.004 0.05" numOctaves="1" seed="4" result="n">
+      <animate attributeName="baseFrequency" dur="14s" values="0.004 0.05;0.006 0.07;0.004 0.05" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Lamiak, back to top">LAMIAK</a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#concept">Concept</a>
+    <a href="#process">Process</a>
+    <a href="#glyphs">Glyphs</a>
+    <a href="#letters">Letters</a>
+    <a href="#euskara">Euskara</a>
+    <a href="#in-use">In use</a>
+  </nav>
+  <a class="try" href="#tester">Try it</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO: the word, and its reflection in cave water -->
+  <section class="hero" aria-labelledby="hero-word">
+    <p class="kicker">A Basque display typeface</p>
+    <div class="pool">
+      <h1 id="hero-word" class="word" aria-label="Lamiak"><span>L</span><span>A</span><span>M</span><span>I</span><span>A</span><span>K</span></h1>
+      <div class="reflection" aria-hidden="true">LAMIAK</div>
+    </div>
+    <p class="tagline lam">Siren that lurks under dark caves</p>
+    <dl class="meta">
+      <div><dt>Designed by</dt><dd>Claire, Madison and Gretchen</dd></div>
+      <div><dt>Style</dt><dd>Display, unicase</dd></div>
+      <div><dt>Characters</dt><dd><span data-count>62</span> glyphs</dd></div>
+      <div><dt>Made with</dt><dd>Illustrator + Fontself</dd></div>
+    </dl>
+    <p class="ripple-hint" aria-hidden="true"><span class="m">Move across the water. Click to make a splash.</span><span class="t">Tap the water to make a splash</span></p>
+    <a class="down" href="#story" aria-label="Scroll to the story"><span></span></a>
+  </section>
+
+  <!-- 01 STORY -->
+  <section class="story" id="story">
+    <div class="wrap">
+      <p class="num">01 <span>The story</span></p>
+      <p class="big-sentence">Lamiak mixes the sharp serifs and heavy stems of <em>Basque type</em> with whimsical curls inspired by the <em>Lamiak</em>, the Basque sirens who lurk in deep waters and caves.</p>
+    </div>
+  </section>
+
+  <!-- 02 INSPIRATION + RESEARCH -->
+  <section class="sec" id="research">
+    <div class="wrap">
+      <p class="num">02 <span>Inspiration and research</span></p>
+      <h2>It started with the creatures of Basque myth.</h2>
+
+      <div class="split">
+        <div class="split-text">
+          <p class="tag">Inspiration</p>
+          <h3 class="lam">The Lamiak</h3>
+          <p>In our research of Basque mythology and culture, we came across many stories about Basque creatures. We named our typeface after the <b>Lamiak</b>: Basque sirens that lurk in deep waters and caves.</p>
+        </div>
+        <div class="mosaic m3">
+          <figure class="ph tall"><img src="assets/lamiak/img/lamia-statue.jpg" alt="A white stone statue of a Lamia combing her hair, in a park" loading="lazy"><figcaption>A Lamia statue</figcaption></figure>
+          <figure class="ph"><img src="assets/lamiak/img/basque-lettering.jpg" alt="Traditional Basque lettering on a poster and a carved stone" loading="lazy"><figcaption>Basque lettering</figcaption></figure>
+          <figure class="ph"><img src="assets/lamiak/img/basque-creatures.jpg" alt="An illustrated chart of creatures from Basque mythology" loading="lazy"><figcaption>Creatures of Basque myth</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="split flip">
+        <div class="split-text">
+          <p class="tag">Research</p>
+          <h3 class="lam">Basque type</h3>
+          <p>We studied what makes Basque typefaces unique: <b>sharp, angular serifs</b> and <b>heavy stems</b>. The whimsical side came from the stories of the Lamiak.</p>
+          <p>We also looked at display fonts that mix sharp and swirly details, and at Basque fonts that use ligatures, an idea we used later for Euskara.</p>
+        </div>
+        <div class="mosaic m4">
+          <figure class="ph wide"><img src="assets/lamiak/img/research-harri.jpg" alt="A Basque typeface sample showing alternates and ligatures" loading="lazy"><figcaption>Basque ligatures and alternates</figcaption></figure>
+          <figure class="ph"><img src="assets/lamiak/img/research-fantasy.jpg" alt="A swirly fantasy display font over a dark forest" loading="lazy"><figcaption>Whimsical curls</figcaption></figure>
+          <figure class="ph"><img src="assets/lamiak/img/research-engraving.jpg" alt="An engraved scene of statues in a cave-like landscape" loading="lazy"><figcaption>Mood: old engravings</figcaption></figure>
+          <figure class="ph wide light strip"><img src="assets/lamiak/img/research-uncharted.jpg" alt="A display font with sharp star-shaped details" loading="lazy"><figcaption>Sharp, angular details</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 CONCEPT -->
+  <section class="sec concept" id="concept">
+    <div class="wrap">
+      <p class="num">03 <span>Conceptual ideas</span></p>
+      <h2>Calligraphic curls, sharpened with Basque edges.</h2>
+      <p class="lede">At first we gathered ideas from the characteristics of Basque type. These are the themes we wanted the letters to carry:</p>
+      <ul class="themes" aria-label="Themes">
+        <li>Mystery</li><li>Beauty</li><li>Fear</li><li>Curiosity</li><li>Protection</li><li>Wonder</li>
+      </ul>
+      <div class="concept-grid">
+        <figure class="anatomy" aria-label="The letter K with its two parts labeled">
+          <div class="glyph-stage"><span class="lam">K</span></div>
+          <span class="pin p-stone" style="left:34%;top:44%"><i>1</i></span>
+          <span class="pin p-water" style="left:70%;top:80%"><i>2</i></span>
+        </figure>
+        <div class="concept-text">
+          <p class="concept-intro">We ended up combining <b>calligraphic forms</b> with <b>sharper, more angular details</b>. Every letter has the two sides:</p>
+          <div class="pair">
+            <p class="pair-n">1</p>
+            <div><h3>The sharp side: Basque type</h3><p>Heavy stems and angular, flared serifs. Solid and old, like carved stone. This is the protection and the fear.</p></div>
+          </div>
+          <div class="pair water">
+            <p class="pair-n">2</p>
+            <div><h3>The whimsical side: the Lamiak</h3><p>A round, calligraphic curl that slips out of the letter, like the siren’s hair or a swirl of dark water. This is the mystery, beauty and wonder.</p></div>
+          </div>
+          <figure class="folk"><img src="assets/lamiak/img/old-folktales.jpg" alt="An old folktale illustration of a siren in dark water under the moon" loading="lazy"><figcaption>The mood we were after: an old folktale</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 IMPLEMENTATION -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <p class="num">04 <span>Implementation</span></p>
+      <h2>Our first letters were full of spirals. We moved the curls to the edges.</h2>
+      <ol class="steps">
+        <li><b>Research</b><span>Basque myths, Basque lettering and display fonts.</span></li>
+        <li><b>Initial letterforms</b><span>Our first letters, like P, R, B and H, had spirals curling inside them.</span></li>
+        <li><b>Refine on guides</b><span>We redrew the whole alphabet in Illustrator on cap-height and baseline guides.</span></li>
+        <li><b>Test spacing</b><span>We set test words like BREAD at different sizes to check the spacing.</span></li>
+        <li><b>Build the font</b><span>We turned it into a working font with Fontself and added accents, numbers and ligatures.</span></li>
+      </ol>
+
+      <div class="proc">
+        <figure class="ph light"><img src="assets/lamiak/img/initial-letterforms.jpg" alt="Early letters J L P R K and Ñ N Ä A Q with spirals" loading="lazy"><figcaption>Another early round: J L P R K and Ñ N Ä A Q</figcaption></figure>
+        <div class="proc-text"><p class="tag">Early rounds</p><p>Our first letters had big spirals curling <b>inside</b> the bowls of P, R, B and Q. We loved the curl, but it was everywhere. Laying out every letter on the artboards helped us see which curls to keep and which to move.</p></div>
+      </div>
+      <figure class="ph full"><img src="assets/lamiak/img/artboards.jpg" alt="Illustrator artboards with early letter sets, the full alphabet on guides, numbers and punctuation, and BREAD spacing tests" loading="lazy"><figcaption>Our Illustrator artboards: early sets, the alphabet on guides (O and S marked for fixes), numbers, punctuation and BREAD spacing tests</figcaption></figure>
+
+      <div class="vs">
+        <figure>
+          <div class="vs-box"><img src="assets/lamiak/img/initial-prbh.jpg" alt="" loading="lazy"></div>
+          <figcaption><b>Before:</b> spirals fill the inside of the letters</figcaption>
+        </figure>
+        <figure class="kept">
+          <div class="vs-box"><span class="lam">PRBH</span></div>
+          <figcaption><b>Final:</b> clean insides, with the curl at the end of the stroke</figcaption>
+        </figure>
+      </div>
+      <div class="why">
+        <p class="why-h">Why we changed it</p>
+        <p>With a spiral inside every letter, the letters got heavy and busy, and the openings started to close up. Moving the curl to the ends of the strokes kept the insides clear, let the sharp Basque serifs show, and made the curl feel special instead of everywhere.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 THE FULL SET -->
+  <section class="sec glyphs" id="glyphs">
+    <div class="wrap">
+      <p class="num">05 <span>The typeface as a whole</span></p>
+      <h2>A complete set: letters, numbers, accents and ligatures.</h2>
+      <p class="lede">Lamiak is <b>unicase</b>: there is one set of capitals, and the lowercase keys type them too. It covers the accents needed for Basque and Spanish, plus three ligatures. Hover or tap any character to see it up close.</p>
+      <div class="inspector">
+        <div class="insp-view" aria-live="polite">
+          <span class="line cap" aria-hidden="true"></span><span class="line base" aria-hidden="true"></span>
+          <span class="insp-glyph lam dlig" id="insp-glyph">K</span>
+          <p class="insp-name"><span id="insp-name">K</span><small id="insp-code">U+004B</small></p>
+        </div>
+        <div class="grid-wrap">
+          <p class="grid-h">Letters</p>
+          <div class="ggrid" data-set="ABCDEFGHIJKLMNOPQRSTUVWXYZ"></div>
+          <p class="grid-h">Numbers</p>
+          <div class="ggrid" data-set="0123456789"></div>
+          <p class="grid-h">Accents</p>
+          <div class="ggrid" data-set="ÄÁÉÍÓÚÜÇÑ"></div>
+          <p class="grid-h">Punctuation</p>
+          <div class="ggrid" data-set="!?.,:;&quot;&amp;()-–—×"></div>
+          <p class="grid-h">Ligatures</p>
+          <div class="ggrid lig" data-lig="TT RR LL"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 LETTER HIGHLIGHTS -->
+  <section class="sec" id="letters">
+    <div class="wrap">
+      <p class="num">06 <span>Letterform highlights</span></p>
+      <h2>One curl ties the system together. Each letter wears it differently.</h2>
+
+      <div class="family">
+        <div class="family-top">
+          <h3>The system: the curl family</h3>
+          <p>The same round curl appears on <b>15 of the 26 letters</b>. The other 11 stay sharp and plain, so every word has calm letters between the curly ones.</p>
+        </div>
+        <p class="family-row lam" aria-label="The alphabet with the 15 curl letters highlighted: C, E, F, G, J, K, L, O, Q, R, S, T, X, Y and Z">
+          <span>A</span><span>B</span><span class="c">C</span><span>D</span><span class="c">E</span><span class="c">F</span><span class="c">G</span><span>H</span><span>I</span><span class="c">J</span><span class="c">K</span><span class="c">L</span><span>M</span><span>N</span><span class="c">O</span><span>P</span><span class="c">Q</span><span class="c">R</span><span class="c">S</span><span class="c">T</span><span>U</span><span>V</span><span>W</span><span class="c">X</span><span class="c">Y</span><span class="c">Z</span>
+        </p>
+      </div>
+
+      <div class="kr">
+        <div class="kr-pair lam" aria-hidden="true"><span>K</span><span>R</span></div>
+        <div>
+          <h3>The system: K and R are built from the same parts</h3>
+          <p>Same heavy stem, same angular serifs, same leg kicking out, and the same curl at the end. If you can read one, you can read the other.</p>
+        </div>
+      </div>
+
+      <div class="hl">
+        <article class="hl-card">
+          <div class="hl-glyph lam" aria-hidden="true">RKX</div>
+          <h3>R K X: the tails</h3>
+          <p>Each leg sweeps down and curls back up, like a tail slipping into water. The K ends the name, so a curl ends every LAMIAK.</p>
+        </article>
+        <article class="hl-card">
+          <div class="hl-glyph lam" aria-hidden="true">EFZ</div>
+          <h3>E F Z: sharp meets curl</h3>
+          <p>Flat, angular arms from Basque type, finished with a small curl at the tip. Both halves of the idea in one letter.</p>
+        </article>
+        <article class="hl-card">
+          <div class="hl-glyph lam" aria-hidden="true">689</div>
+          <h3>6 8 9: curls in the numbers</h3>
+          <p>The numbers carry the curl too, tucked inside the 8 and swinging out of the 6 and 9, so dates and prices match the letters.</p>
+        </article>
+        <article class="hl-card">
+          <div class="hl-glyph lam" aria-hidden="true">A</div>
+          <h3>A: a cave mouth</h3>
+          <p>The crossbar curves up like a smile, and the narrow opening above it looks like the mouth of a cave.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 EUSKARA + LIGATURES -->
+  <section class="sec euskara" id="euskara">
+    <div class="wrap">
+      <p class="num">07 <span>Built for Euskara</span></p>
+      <h2>Ligatures for the double letters of the Basque language.</h2>
+      <p class="lede">Euskara, the Basque language, uses double letters like <b>TT</b>, <b>RR</b> and <b>LL</b>. We designed a ligature for each one, so the pair joins into a single shape. They work in English too.</p>
+      <div class="ligs">
+        <div class="lig-col">
+          <p class="lig-big lam dlig" aria-label="TT ligature">TT</p>
+          <dl>
+            <div><dt class="lam dlig">Ttipi</dt><dd>Tiny, small</dd></div>
+            <div><dt class="lam dlig">Ttaka-ttaka</dt><dd>Tap-tap</dd></div>
+            <div class="en"><dt class="lam dlig">Letter, butter</dt><dd>English</dd></div>
+          </dl>
+        </div>
+        <div class="lig-col">
+          <p class="lig-big lam dlig" aria-label="RR ligature">RR</p>
+          <dl>
+            <div><dt class="lam dlig">Zoragarri</dt><dd>Wonderful</dd></div>
+            <div><dt class="lam dlig">Elurra</dt><dd>Snow</dd></div>
+            <div class="en"><dt class="lam dlig">Borrow, mirror</dt><dd>English</dd></div>
+          </dl>
+        </div>
+        <div class="lig-col">
+          <p class="lig-big lam dlig" aria-label="LL ligature">LL</p>
+          <dl>
+            <div><dt class="lam dlig">Llabur</dt><dd>Short</dd></div>
+            <div><dt class="lam dlig">Bello</dt><dd>Warm</dd></div>
+            <div class="en"><dt class="lam dlig">Hello, yellow</dt><dd>English</dd></div>
+          </dl>
+        </div>
+      </div>
+      <h3 class="apps-h">Euskara close-up</h3>
+      <div class="words">
+        <div><p class="lam">Kaixo</p><span>Hello</span></div>
+        <div><p class="lam">Mesedez</p><span>Please</span></div>
+        <div><p class="lam">Agur</p><span>Goodbye</span></div>
+        <div><p class="lam">Topa!</p><span>Cheers!</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 TYPED EXAMPLES -->
+  <section class="sec inuse" id="in-use">
+    <div class="wrap">
+      <p class="num">08 <span>Typed examples</span></p>
+      <h2>Big or small, in English or Euskara, it reads like a folktale.</h2>
+
+      <div class="waterfall" aria-label="Lamiak at five sizes">
+        <p class="lam dlig" style="--s:120px">Dark waters</p>
+        <p class="lam dlig" style="--s:72px">The siren of the caves</p>
+        <p class="lam dlig" style="--s:44px">She combs her hair with a golden comb</p>
+        <p class="lam dlig" style="--s:28px">The story of the Lamiak siren who lurks in the dark waters of caves</p>
+        <p class="lam dlig" style="--s:18px">Mystery, beauty, fear, curiosity, protection and wonder. 0123456789</p>
+      </div>
+      <p class="sizes"><span>120 px</span><span>72 px</span><span>44 px</span><span>28 px</span><span>18 px</span></p>
+
+      <div class="pangrams">
+        <div class="pg"><p class="lam dlig">The quick brown fox jumps over the lazy dog.</p><p class="lam dlig eu">Azeri arre azkarrak txakur alferraren gainetik salto egiten du.</p><span>English / Euskara</span></div>
+        <div class="pg"><p class="lam dlig">Sphinx of black quartz, judge my vow.</p><p class="lam dlig eu">Kuartzo beltzezko esfinge, epa ezazu nire zina.</p><span>English / Euskara</span></div>
+      </div>
+
+      <div class="para">
+        <p class="lam dlig">The story of the Lamiak siren who lurks in the dark waters of caves. Travelers who stop at the edge of the water hear her combing her hair, and some of them never leave. Happily ever after?</p>
+        <p class="para-note">A short paragraph shows how Lamiak holds up in a block of text. It is a display face, so it works best in short lines like titles, signs and labels.</p>
+      </div>
+
+      <h3 class="apps-h">In the real world</h3>
+      <div class="apps">
+        <figure class="app poster">
+          <div class="poster-art">
+            <p class="p-top lam">A night of Basque folk tales</p>
+            <p class="p-word lam">Lamiak</p>
+            <p class="p-sub lam">Under the cave - Friday 8 PM</p>
+          </div>
+          <figcaption>Event poster</figcaption>
+        </figure>
+        <figure class="app book">
+          <div class="book-art">
+            <p class="b-word lam">The Siren of the Dark Caves</p>
+            <p class="b-sub lam">Basque folk tales</p>
+          </div>
+          <figcaption>Book cover</figcaption>
+        </figure>
+        <figure class="app bottle">
+          <div class="bottle-art" aria-hidden="true">
+            <span class="neck"></span>
+            <span class="label"><b class="lam">Lamia</b><i class="lam">Basque cider</i></span>
+          </div>
+          <figcaption>Cider label</figcaption>
+        </figure>
+        <figure class="app vinyl">
+          <div class="wall"><p class="lam">Kaixo!</p></div>
+          <figcaption>Cut in vinyl, on a wall</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TYPE TESTER -->
+  <section class="sec tester" id="tester">
+    <div class="wrap">
+      <p class="num">Try it</p>
+      <h2>Type anything in Lamiak.</h2>
+      <div class="t-controls">
+        <label>Size <input type="range" id="t-size" min="24" max="220" value="110"><output id="t-size-o">110</output></label>
+        <label>Spacing <input type="range" id="t-track" min="-4" max="30" value="4"><output id="t-track-o">4</output></label>
+        <label class="t-lig"><input type="checkbox" id="t-lig" checked> Ligatures</label>
+        <div class="t-presets" role="group" aria-label="Sample text">
+          <button type="button" data-t="Siren that lurks under dark caves">Siren</button>
+          <button type="button" data-t="Kaixo! Topa! Zoragarri">Euskara</button>
+          <button type="button" data-t="ABCDEFGHIJKLMNOPQRSTUVWXYZ">A to Z</button>
+          <button type="button" data-t="Your name here">Your name</button>
+        </div>
+        <button type="button" class="t-theme" aria-pressed="false">Light</button>
+      </div>
+      <div class="t-box"><p class="t-text lam dlig" id="t-text" contenteditable="true" spellcheck="false" aria-label="Type to test Lamiak">Siren that lurks under dark caves</p></div>
+    </div>
+  </section>
+
+  <!-- CLOSE: back to the water, now gold -->
+  <section class="close" aria-labelledby="close-h">
+    <p class="close-kicker lam">The story of the Lamiak siren who lurks in the dark waters of caves</p>
+    <div class="pool">
+      <h2 id="close-h" class="word gold" aria-label="Lamiak">LAMIAK</h2>
+      <div class="reflection" aria-hidden="true">LAMIAK</div>
+    </div>
+    <p class="close-line">Lamiak began as a Basque legend and a curl. Now it is a full typeface you can type with, in English and in Euskara.</p>
+    <p class="credits">Designed by <b>Claire</b>, <b>Madison</b> and <b>Gretchen</b> &middot; November 2026</p>
+    <p class="back"><a href="index.html#work">← Gretchen Riccobuono’s portfolio</a></p>
+  </section>
+</main>
+
+<script src="assets/lamiak/lamiak.js?v=3"></script>
+</body>
+</html>
