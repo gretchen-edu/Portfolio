@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/lamiak/lamiak.css?v=3">
+  <link rel="stylesheet" href="assets/lamiak/lamiak.css?v=6">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -307,34 +307,85 @@
         <p class="para-note">A short paragraph shows how Lamiak holds up in a block of text. It is a display face, so it works best in short lines like titles, signs and labels.</p>
       </div>
 
-      <h3 class="apps-h">In the real world</h3>
-      <div class="apps">
-        <figure class="app poster">
-          <div class="poster-art">
-            <p class="p-top lam">A night of Basque folk tales</p>
-            <p class="p-word lam">Lamiak</p>
-            <p class="p-sub lam">Under the cave - Friday 8 PM</p>
-          </div>
-          <figcaption>Event poster</figcaption>
-        </figure>
-        <figure class="app book">
-          <div class="book-art">
-            <p class="b-word lam">The Siren of the Dark Caves</p>
-            <p class="b-sub lam">Basque folk tales</p>
-          </div>
-          <figcaption>Book cover</figcaption>
-        </figure>
-        <figure class="app bottle">
-          <div class="bottle-art" aria-hidden="true">
-            <span class="neck"></span>
-            <span class="label"><b class="lam">Lamia</b><i class="lam">Basque cider</i></span>
-          </div>
-          <figcaption>Cider label</figcaption>
-        </figure>
-        <figure class="app vinyl">
-          <div class="wall"><p class="lam">Kaixo!</p></div>
-          <figcaption>Cut in vinyl, on a wall</figcaption>
-        </figure>
+      <div class="uc" id="details">
+        <h3 class="uc-h">Up close: what we drew into each letter</h3>
+        <p class="uc-lede">Every Lamiak letter mixes <b>sharp Basque details</b> <span class="key k-sharp"></span> with the <b>siren’s curl</b> <span class="key k-curl"></span>. Here are four letters, with the parts that make them Lamiak pointed out.</p>
+        <svg class="defs" aria-hidden="true"><defs>
+          <marker id="ah-c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.2 8.5 5 2 8.8" fill="none" stroke="#F2E6CF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+          <marker id="ah-w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.2 8.5 5 2 8.8" fill="none" stroke="#4FB3AC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+        </defs></svg>
+        <div class="uc-grid">
+          <figure class="uc-card">
+            <div class="uc-stage" role="img" aria-label="The letter R with three details marked">
+              <svg class="arrows" viewBox="0 0 100 100" aria-hidden="true">
+                <text class="glyph" x="50" y="66" text-anchor="middle">R</text>
+                <path class="c" pathLength="1" d="M9 55 Q23.8 59.7 37.2 52" marker-end="url(#ah-c)"/>
+                <path class="c" pathLength="1" d="M11 13 Q18.1 23.7 30.8 25.8" marker-end="url(#ah-c)"/>
+                <path class="w" pathLength="1" d="M88 90 Q82.6 79 70.9 75.5" marker-end="url(#ah-w)"/>
+              </svg>
+              <span class="pin" style="left:9%;top:55%"><i>1</i></span>
+              <span class="pin" style="left:11%;top:13%"><i>2</i></span>
+              <span class="pin p-water" style="left:88%;top:90%"><i>3</i></span>
+            </div>
+            <figcaption><ol>
+              <li><i>1</i><span><b>Heavy stem</b>Thick and straight, like letters carved in stone.</span></li>
+              <li><i>2</i><span><b>Angular serifs</b>They flare out to sharp points instead of rounding off.</span></li>
+              <li class="w"><i>3</i><span><b>The tail curl</b>The leg sweeps below the line and curls back up, like a tail slipping into water.</span></li>
+            </ol></figcaption>
+          </figure>
+          <figure class="uc-card">
+            <div class="uc-stage" role="img" aria-label="The letter A with three details marked">
+              <svg class="arrows" viewBox="0 0 100 100" aria-hidden="true">
+                <text class="glyph" x="50" y="66" text-anchor="middle">A</text>
+                <path class="c" pathLength="1" d="M88 13 Q73.6 14.6 65.1 26.3" marker-end="url(#ah-c)"/>
+                <path class="w" pathLength="1" d="M50 90 Q52.5 72 50 55.2" marker-end="url(#ah-w)"/>
+                <path class="c" pathLength="1" d="M11 84 Q26.9 80.4 35 66.2" marker-end="url(#ah-c)"/>
+              </svg>
+              <span class="pin" style="left:88%;top:13%"><i>1</i></span>
+              <span class="pin p-water" style="left:50%;top:90%"><i>2</i></span>
+              <span class="pin" style="left:11%;top:84%"><i>3</i></span>
+            </div>
+            <figcaption><ol>
+              <li><i>1</i><span><b>Flat cap</b>A wide, flat bar across the top, like the roof of a cave.</span></li>
+              <li class="w"><i>2</i><span><b>Smiling crossbar</b>It curves up like a smile, leaving a narrow cave-mouth opening above it.</span></li>
+              <li><i>3</i><span><b>Flared feet</b>The legs widen into sharp feet, so the letter stands solid.</span></li>
+            </ol></figcaption>
+          </figure>
+          <figure class="uc-card">
+            <div class="uc-stage" role="img" aria-label="The letter E with its details marked">
+              <svg class="arrows" viewBox="0 0 100 100" aria-hidden="true">
+                <text class="glyph" x="50" y="66" text-anchor="middle">E</text>
+                <path class="c" pathLength="1" d="M85 11 Q68.1 12.5 57.8 26" marker-end="url(#ah-c)"/>
+                <path class="w" pathLength="1" d="M91 47 Q80.5 35.8 65.2 36" marker-end="url(#ah-w)"/>
+                <path class="w" pathLength="1" d="M91 47 Q75.7 46.7 65.2 57.8" marker-end="url(#ah-w)"/>
+              </svg>
+              <span class="pin" style="left:85%;top:11%"><i>1</i></span>
+              <span class="pin p-water" style="left:91%;top:47%"><i>2</i></span>
+            </div>
+            <figcaption><ol>
+              <li><i>1</i><span><b>Sharp top arm</b>Flat and angular, straight from Basque type.</span></li>
+              <li class="w"><i>2</i><span><b>Curled tips</b>The middle and bottom arms end in small curls. Both halves of the idea in one letter.</span></li>
+            </ol></figcaption>
+          </figure>
+          <figure class="uc-card">
+            <div class="uc-stage" role="img" aria-label="The letter Y with three details marked">
+              <svg class="arrows" viewBox="0 0 100 100" aria-hidden="true">
+                <text class="glyph" x="50" y="66" text-anchor="middle">Y</text>
+                <path class="w" pathLength="1" d="M9 50 Q23.2 46.1 30 33" marker-end="url(#ah-w)"/>
+                <path class="c" pathLength="1" d="M90 12 Q75.1 13.9 66.4 26.1" marker-end="url(#ah-c)"/>
+                <path class="c" pathLength="1" d="M86 76 Q75.5 58.9 55.8 55" marker-end="url(#ah-c)"/>
+              </svg>
+              <span class="pin p-water" style="left:9%;top:50%"><i>1</i></span>
+              <span class="pin" style="left:90%;top:12%"><i>2</i></span>
+              <span class="pin" style="left:86%;top:76%"><i>3</i></span>
+            </div>
+            <figcaption><ol>
+              <li class="w"><i>1</i><span><b>Spiral arm</b>The left arm rolls into a full spiral, like a lock of the siren’s hair.</span></li>
+              <li><i>2</i><span><b>Straight arm</b>The right arm stays sharp, so the curl has something calm next to it.</span></li>
+              <li><i>3</i><span><b>One strong stem</b>Both arms meet in a single heavy stem with flared feet.</span></li>
+            </ol></figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -372,6 +423,6 @@
   </section>
 </main>
 
-<script src="assets/lamiak/lamiak.js?v=3"></script>
+<script src="assets/lamiak/lamiak.js?v=4"></script>
 </body>
 </html>

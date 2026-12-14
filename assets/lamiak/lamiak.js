@@ -197,7 +197,7 @@
   })();
 
   /* reveal on scroll */
-  const rv = $$(".sec h2, .sec .lede, .split, .themes, .concept-grid, .steps li, .proc, .ph.full, .vs, .why, .lig-col, .words div, .pangrams, .inspector, .family, .kr, .hl-card, .waterfall, .para, .app, .t-box, .big-sentence");
+  const rv = $$(".sec h2, .sec .lede, .split, .themes, .concept-grid, .steps li, .proc, .ph.full, .vs, .why, .lig-col, .words div, .pangrams, .inspector, .family, .kr, .hl-card, .waterfall, .para, .uc-card, .t-box, .big-sentence");
   rv.forEach(el => el.classList.add("rv"));
   if ("IntersectionObserver" in window && !reduce) {
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
