@@ -205,11 +205,16 @@
   } else rv.forEach(el => el.classList.add("in"));
 
   /* highlight the section you are in */
+  let last = -2;
   const links = $$(".nav nav a"), secs = links.map(a => $(a.getAttribute("href")));
   const onScroll = () => {
     const y = scrollY + 140; let cur = -1;
     secs.forEach((s, i) => { if (s && s.offsetTop <= y) cur = i; });
     links.forEach((a, i) => a.classList.toggle("on", i === cur));
+    // on phones the menu is a swipeable row: keep the current section in view
+    const bar = links[0] && links[0].parentElement;
+    if (cur !== last && cur > -1 && bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: links[cur].offsetLeft - 18, behavior: "smooth" });
+    last = cur;
   };
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 })();
