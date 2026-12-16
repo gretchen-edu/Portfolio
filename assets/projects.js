@@ -152,15 +152,15 @@ window.PROJECTS = [
     slug: "lamiak",
     href: "lamiak.html",
     title: "Lamiak Typeface",
-    short: "A Basque display typeface with curls that move like water, designed with Claire and Madison.",
+    short: "A Basque display typeface named after a water spirit with webbed duck feet, from first sketches to our exhibition. Designed with Claire and Madison.",
     tags: ["Typography"],
     tools: "Illustrator, Fontself",
-    size: "Typeface, 56 glyphs",
+    size: "Typeface, 62 glyphs",
     year: "2026",
     course: "",
-    color: "#0D2A2F", ink: "#F2E6CF",
-    cover: "covers/lamiak.jpg",
-    body: ["Lamiak turns the curling hooks of traditional Basque lettering into the siren of Basque myth."],
+    color: "#2E55A6", ink: "#EBF0F2",
+    cover: "covers/lamiak.jpg?v=2",
+    body: ["Lamiak mixes the sharp serifs and heavy stems of Basque type with whimsical curls inspired by the Lamiak, a Basque water spirit with golden hair and webbed duck feet."],
     images: []
   }
 ];
